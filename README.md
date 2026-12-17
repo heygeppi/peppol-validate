@@ -141,7 +141,7 @@ Sinon → **abandon** de l'hypothèse, archivage, leçon documentée.
 
 ## Article de lancement
 
-[Peppol BIS 3.0 CLI Validator: Offline, Zero-API, SARIF for CI – Would You Use It?](https://dev.to/geppi_b3d7add422559d44be7) *(lien actif une fois publié)*
+[Peppol BIS 3.0 CLI Validator: Offline, Zero-API, SARIF for CI – Would You Use It?](https://dev.to/geppi_b3d7add422559d44be7/peppol-bis-30-cli-validator-offline-zero-api-sarif-for-ci-would-you-use-it-41d2) *(publié le 17/12/2026, ID 5294738)*
 
 ## Licence
 
